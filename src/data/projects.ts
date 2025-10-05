@@ -1,0 +1,91 @@
+export const projectsData = [
+  {
+    id: '1',
+    title: 'Projeto Zoo',
+    description: 'Passeio com crianças em situação de vulnerabilidade social ao Zoológico de São Paulo, promovendo lazer, aprendizado e contato com a natureza por meio de atividades educativas e recreativas.',
+    objective: 'Proporcionar inclusão social e acesso ao lazer por meio de uma experiência educativa e recreativa no Zoológico de São Paulo. O passeio visa estimular o interesse das crianças pela fauna e pela conservação ambiental, fortalecer vínculos sociais e contribuir para o desenvolvimento pessoal, alinhando-se à missão da Rosa dos Ventos de democratizar o turismo e o lazer para públicos em situação de vulnerabilidade.',
+    location: 'Zoológico de São Paulo - Av. Miguel Estefno, 4241 - Água Funda, São Paulo - SP, 04301-905',
+    schedule: 'Início: 26 de julho de 2025 - Fim: 26 de julho de 2025. Passeio único.',
+    volunteers: [
+     'Juliana Torres',
+     'Adailton Melo',
+     'Rosangela Silva',
+     'Maria Julia Pinheiro',
+     'Kaique dos Santos'
+   ],
+    gallery: [
+      require('../../assets/images/foto_zoo_1.jpg'),
+      require('../../assets/images/foto_zoo_2.jpg'),
+      require('../../assets/images/foto_zoo_3.jpg'),
+      require('../../assets/images/foto_zoo_4.jpg'),
+      require('../../assets/images/foto_zoo_5.jpg'),
+      require('../../assets/images/foto_zoo_6.jpg'),
+      require('../../assets/images/foto_zoo_7.jpg'),
+      require('../../assets/images/foto_zoo_8.jpg'),
+      require('../../assets/images/foto_zoo_9.jpg'),
+      require('../../assets/images/foto_zoo_10.jpg'),
+      require('../../assets/images/foto_zoo_11.jpg'),
+      require('../../assets/images/foto_zoo_12.jpg'),
+      require('../../assets/images/foto_zoo_13.jpg'),
+      require('../../assets/images/foto_zoo_14.jpg'),
+    ],
+    status: 'Concluído',
+  },
+  {
+    id: '2',
+    title: 'Projeto Cinusp',
+    description: 'Passeio com crianças em situação de vulnerabilidade social ao CINUSP para assistir ao filme Turma da Mônica, proporcionando uma experiência de lazer e contato com o cinema.',
+    objective: 'Promover a inclusão social e o acesso à cultura por meio de uma atividade cinematográfica que desperta a imaginação, incentiva o interesse pelas artes e fortalece o vínculo entre as crianças e os voluntários. A ação contribui para ampliar o repertório cultural dos participantes e reforça o compromisso da Rosa dos Ventos em oferecer experiências educativas e de lazer a públicos em situação de vulnerabilidade.',
+    location: 'CINUSP - R. do Anfiteatro, 109 - Butantã, São Paulo - SP, 05508-060',
+    schedule: 'Início: 13 de setembro de 2025 - Fim: 13 de setembro de 2025. Passeio único.',
+    volunteers: [
+     'Juliana Torres',
+     'Amanda Souza',
+     'Jheniffer Neves',
+     'Kaique dos Santos'
+   ],
+    gallery: [
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_1.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_2.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_3.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_5.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_6.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_7.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_8.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_9.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_10.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_11.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_13.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_14.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_15.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_16.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_17.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_18.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_19.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_20.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_21.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_22.jpg'),
+      require('../../assets/images/Passeio CINUSP/foto_cinusp_23.jpg'),
+    ],
+    status: 'Concluído',
+  },
+  {
+    id: '3',
+    title: 'Projeto Jardim Botânico',
+    description: 'Passeio com crianças em situação de vulnerabilidade social ao Jardim Botânico de São Paulo, promovendo lazer, contato com a natureza e aprendizado sobre o meio ambiente.',
+    objective: 'Proporcionar uma experiência educativa e recreativa que incentive o respeito e o cuidado com a natureza. O passeio busca despertar o interesse das crianças pela biodiversidade, estimular a consciência ambiental e fortalecer vínculos sociais por meio de atividades ao ar livre, alinhando-se à missão da Rosa dos Ventos de democratizar o acesso ao lazer e à educação ambiental.',
+    location: 'Jardim Botânico de São Paulo - Av. Miguel Estefno, 3031 - Vila Água Funda, São Paulo - SP, 04301-905',
+    schedule: 'Início: 15 de novembro de 2025 - Fim: 15 de novembro de 2025. Passeio único.',
+    volunteers: [
+      'Rosangela Silva',
+      'Maria Julia Pinheiro',
+   ],
+    gallery: [
+
+    ],
+    status: 'Em andamento',
+  },
+];
+
+export type Project = typeof projectsData[0];
+
